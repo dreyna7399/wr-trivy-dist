@@ -1,0 +1,26 @@
+From 7319e66f25932f23303de281e659af637026ead5 Mon Sep 17 00:00:00 2001
+From: Dapeng Yu <dapeng.yu@windriver.com>
+Date: Tue, 22 Oct 2024 18:27:47 +0800
+Subject: [PATCH 2/2] feat(wrlinux): Add SBOM support for Wind River Linux
+
+Signed-off-by: Dapeng Yu <dapeng.yu@windriver.com>
+---
+ pkg/purl/purl.go | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+diff --git a/pkg/purl/purl.go b/pkg/purl/purl.go
+index 2597a07ae..6f9597500 100644
+--- a/pkg/purl/purl.go
++++ b/pkg/purl/purl.go
+@@ -497,7 +497,7 @@ func purlType(t ftypes.TargetType) string {
+ 	case ftypes.RedHat, ftypes.CentOS, ftypes.Rocky, ftypes.Alma,
+ 		ftypes.Amazon, ftypes.Fedora, ftypes.Oracle, ftypes.OpenSUSE,
+ 		ftypes.OpenSUSELeap, ftypes.OpenSUSETumbleweed, ftypes.SLES, ftypes.SLEMicro, ftypes.Photon,
+-		ftypes.Azure, ftypes.CBLMariner, ftypes.CoreOS:
++		ftypes.Azure, ftypes.CBLMariner, ftypes.CoreOS, ftypes.WRLinux:
+ 		return packageurl.TypeRPM
+ 	case ftypes.Bottlerocket:
+ 		return packageurlTypeBottlerocket
+-- 
+2.49.0
+

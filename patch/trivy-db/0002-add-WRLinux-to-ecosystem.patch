@@ -1,0 +1,25 @@
+From d3bf0ca59e9c27a80f04b617652cf63b5490640d Mon Sep 17 00:00:00 2001
+From: David Reyna <David.Reyna@windriver.com>
+Date: Mon, 3 Nov 2025 04:13:06 -0800
+Subject: [PATCH] add WRLinux to ecosystem
+
+Signed-off-by: David Reyna <David.Reyna@windriver.com>
+---
+ pkg/ecosystem/ecosystem.go | 1 +
+ 1 file changed, 1 insertion(+)
+
+diff --git a/pkg/ecosystem/ecosystem.go b/pkg/ecosystem/ecosystem.go
+index 75c2bee..f4e91ce 100644
+--- a/pkg/ecosystem/ecosystem.go
++++ b/pkg/ecosystem/ecosystem.go
+@@ -44,6 +44,7 @@ const (
+ 	Echo        Type = "echo"
+ 	MinimOS     Type = "minimos"
+ 	Seal        Type = "seal"
++        WRLinux     Type = "wrlinux"
+ )
+ 
+ // String returns the string representation of the ecosystem type
+-- 
+2.49.0
+
